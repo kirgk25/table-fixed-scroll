@@ -1,7 +1,7 @@
 {
   "name": "table-fixed-scroll",
-  "version": "3.0.3",
-  "description": "Plugin to make table headers pinned to the top of the page after scrolling the page.",
+  "version": "4.0.0",
+  "description": "The table-fixed-scroll package places the column header cells at the top and the row header cells on the left as you scroll through the page.",
   "main": "table-fixed-scroll.js",
   "repository": {
     "type": "git",
@@ -9,18 +9,21 @@
   },
   "keywords": [
     "table",
-    "scroll",
+    "scrolling",
     "header",
     "html",
     "css",
     "fixed thead",
     "sticky thead",
     "fixed header",
-    "sticky header",
     "fixed table header",
     "pinned table header",
     "attached table header",
+    "adaptive table header",
     "sticky table header",
+    "sticky header",
+    "sticky column header cells",
+    "sticky row header cells",
     "pin the table header to the top of the page",
     "scrollable table",
     "attach the table header to the top of the page after scrolling the page"

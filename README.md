@@ -1,8 +1,9 @@
 # table-fixed-scroll
 
 ## About
-JavaScript plugin __table-fixed-scroll__ allow you to make
-table headers adapt. Table headers will be pinned to top after they were scrolled.
+
+The __table-fixed-scroll__ package places the column header cells at the top and the row header cells on the left as you scroll through the page.
+
 <hr>
 <picture>
   <img src="https://raw.githubusercontent.com/kirgk25/storage/main/table-fixed-scroll.gif">
@@ -12,13 +13,13 @@ table headers adapt. Table headers will be pinned to top after they were scrolle
 ## How to use it
 
 ### Step 1
-Install plugin:<br>
+Install the package using npm:<br>
 ```
 npm install table-fixed-scroll
 ```
 
 ### Step 2
-Load plugin into your JavaScript code by one of two methods:<br>
+Load the package into your JavaScript code by one of two methods:<br>
 
 #### Method 1. Using import
 ```
@@ -31,13 +32,17 @@ const tableFixedScroll = require('table-fixed-scroll');
 ```
 
 ### Step 3
-Initialize plugin in your JavaScript code:<br>
+Initialize the package in your JavaScript code:<br>
 ```
 tableFixedScroll.init();
 ```
 
 ### Step 4
-Add class __table-fixed-scroll__ to table that you want to be with adapt header:<br>
+
+#### Vertical scrolling
+
+If you want <i>column</i> header cells to be located at the top of the page when scrolling <i>vertically</i>, then add the <i>table-fixed-scroll</i> class to the table
+
 ```html
 <table class="table-fixed-scroll">
     <thead>...</thead>
@@ -45,21 +50,50 @@ Add class __table-fixed-scroll__ to table that you want to be with adapt header:
 </table>
 ```
 
+#### Horizontal scrolling
+
+If you want <i>row</i> header cells to be located on the left of the page when scrolling <i>horizontally</i>, then add the <i>table-fixed-scroll-horizontal-cell</i> class to the row header cells
+
+```html
+<table>
+    <thead>...</thead>
+    <tbody>
+        <tr>
+            <th class="table-fixed-scroll-horizontal-cell" rowspan="2">Header B1</th>
+            <th class="table-fixed-scroll-horizontal-cell">Header B2</th>
+            <td>Cell 1</td>
+            <td>Cell 2</td>
+            <td>Cell 3</td>
+            <td>Cell 4</td>
+            <td>Cell 5</td>
+            <td>Cell 6</td>
+            <td>Cell 7</td>
+        </tr>
+    </tbody>
+</table>
+```
+
+<b>Note:</b> It is possible to use the package for both vertical and horizontal scrolling independently of each other. 
+
+<hr>
+
 ## Keywords
 - table
-- scroll
+- scrolling
 - header
 - html
 - css
 - fixed thead
-- sticky thead
 - fixed header
 - sticky header
 - fixed table header
 - pinned table header
 - attached table header
+- adaptive table header
 - sticky table header
+- sticky thead
+- sticky column header cells
+- sticky row header cells
 - pin the table header to the top of the page
 - scrollable table
 - attach the table header to the top of the page after scrolling the page
-
