@@ -1,6 +1,6 @@
 {
   "name": "table-fixed-scroll",
-  "version": "4.0.0",
+  "version": "4.0.1",
   "description": "The table-fixed-scroll package places the column header cells at the top and the row header cells on the left as you scroll through the page.",
   "main": "table-fixed-scroll.js",
   "repository": {
